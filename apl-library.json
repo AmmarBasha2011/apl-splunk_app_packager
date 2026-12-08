@@ -1,0 +1,20 @@
+{
+  "name": "splunk_app_packager",
+  "package": "splunk_app_packager",
+  "version": "1.0.0",
+  "title": "مكتبة splunk_app_packager — مكتبة splunk_app_packager للغة APL للغة APL",
+  "description": "مكتبة splunk_app_packager للغة APL. كلمات عربية للغة APL تلف حزمة splunk_app_packager.",
+  "entry": "splunk_app_packager_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "splunk_app_packager"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "splunk_app_packager"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-splunk_app_packager"
+}
