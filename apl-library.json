@@ -3,7 +3,7 @@
  "package": "splunk_app_packager",
  "version": "1.0.0",
  "title": "مكتبة splunk_app_packager للغة APL",
- "description": "مكتبة splunk_app_packager للغة APL. كلمات عربية للغة APL تلف حزمة splunk_app_packager.",
+ "description": "تغليف تطبيقات Splunk ونشرها بأسماء عربية: الحزم والنشر.",
  "entry": "splunk_app_packager_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
